@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+frontend/dist/
+**/dist/
+**/dist-ssr/
+
+# Local runtime/cache data
+worker/.wrangler/
+.wrangler/
+.vite/
+**/.vite/
+
+# Local secrets (never commit or share)
+frontend/.env.local
+frontend/.env.*.local
+worker/.dev.vars
+worker/.dev.vars.*
+!worker/.dev.vars.example
+
+# Logs and OS/editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
